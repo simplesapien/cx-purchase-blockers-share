@@ -1,0 +1,1105 @@
+NiaHealth purchase-blocker report
+2026-03-18 to 2026-04-17
+Conversations reviewed: 780
+Prospects with a blocker: 628
+Likely purchased / existing: 152
+
+## Price / Cost (93)
+Cost is too high, asking for discount, comparing pricing.
+- Customer explicitly stated interest in understanding cost before proceeding; agent provided pricing but no confirmation of purchase, and conversation closed with customer moved to separate SMS thread.
+    "I'm just interested in the cost before I start anything"
+- Customer asked about deals/discounts on CGM product; agent indicated none currently available.
+    "I was wondering if there were any deals on purchasing the CGM?"
+- Omega panel add-on costs $200, which may be a barrier; customer inquired about pricing without committing to purchase.
+    "How much is the omega panel add-on?"
+- Customer hesitant about total cost with microbiome add-on; agent provided pricing ($599 base + $390 microbiome + potential thyroid add-on) but customer did not proceed to checkout.
+    "How much would a test like that cost with the microbiome?"
+- Customer hesitant about upfront $599 annual payment; finds cost too high even without tax and prefers monthly options.
+    "coughing up 599 plus tax is a bit too much"
+- Customer expected $499 plan with $100 discount, but promotion ended. Referral code ($200 off) also expired and cannot be combined with other offers. Customer received alternative discount codes but original deal structure no longer available.
+    "Originally, the plan was saying $499 ($100 off), but now it doesn't. In addition, I also have a $200 off referral code that I'm not able to apply for some reason."
+- Customer waiting for discount code before purchasing; unwilling to buy at full price.
+    "Love to do this but have to wait for the discount code"
+- Customer questioning the pricing options ($299 vs $599), indicating cost sensitivity and need to understand what each tier offers before committing.
+    "$299 or $599 ??"
+- Cost is a barrier to purchase; customer indicates they would buy if finances were not a constraint.
+    "Finance is a factor or I would have been all over it already."
+- Customer inquired about cost; agent provided pricing and promotion details, but customer did not proceed with purchase or further engagement after pricing was presented.
+    "Cost?"
+- Customer explicitly declined due to cost concerns and indicated they do not want further assistance.
+    "Thanks I'm gonna pass at this time due to cost"
+- Customer asked about discounts before proceeding with purchase, suggesting price sensitivity may be preventing conversion.
+    "Are there any discounts right now?"
+- Customer expected a $200 promotional discount to appear during checkout but it did not, causing confusion about pricing.
+    "I don't see that $200 promo on the page where I select plan"
+- Customer finds the service too expensive; agent mentioned HSA eligibility and promotions but customer has not committed to purchase.
+    "It's too expensive"
+- Customer states they are tight on funding at the moment and needs to assess whether the service justifies the cost before committing.
+    "I need to assess if this is what I need before spending the money. I am also tight on additional funding at the moment."
+- Customer asked about cost as opening question; pricing provided ($299–$1999 range) but no confirmation of purchase or plan selection after agent response.
+    "Cost?"
+- Customer inquired about cost as opening question; no follow-up engagement after agent provided pricing and promotion details.
+    "What is the cost"
+- Customer inquired about discounted family plan pricing for 4 people; agent provided options but customer has not confirmed purchase or proceeded to checkout.
+    "Wondering if there is any discounted pricing for me if I get a family plan (4) Memberships."
+- Customer determined that the total cost of the Core Family plan plus required male and female panel add-ons exceeds what they're willing to pay; decided to pursue testing through their doctor instead.
+    "Price wise we're at a breakpoint where it's worth just going to the dr for the recs."
+- Customer expressed hesitation with 'No thank you' after learning about yearly subscription pricing ($299–$1,999/yr), suggesting cost or commitment level is a barrier.
+    "No thank you."
+- Customer expressed concern about cost with no pricing displayed upfront; uncertain if any tier fits their budget.
+    "I am a little concerned about the cost which there is no mention of"
+- Customer states the price tag for the 150+ biomarker plan is likely too high, even after learning about promotional discounts and family pricing.
+    "the 150+ bio markers is what drew us to niahealth, but unfortunately the price tag associated is likely too high for us!"
+- Customer asked about program cost; agent provided pricing but customer did not proceed with purchase or express interest in any plan tier.
+    "What is the cost of this program"
+- Customer has not confirmed purchase. Agent provided pricing ($449–$499 per person) and promo details, but no purchase confirmation follows. Promo expiration pressure suggests customer may be price-sensitive.
+- Customer inquired about pricing rates but did not proceed to purchase after finding the information.
+    "Hi, what are the rates?"
+- Customer expressed concern about pricing upfront; agent provided plan options but customer did not proceed with purchase or indicate willingness to buy.
+    "What is this price?"
+- Customer asked for pricing; agent provided plan costs ranging from $299–$1,999/year but no follow-up from customer indicating purchase decision or concerns.
+    "Cost please?"
+- Customer inquired about plan pricing; no follow-up engagement after agent provided cost breakdown.
+    "Cost of plans?"
+- Customer's initial message indicated cost concern; agent provided pricing but no confirmation of purchase or plan selection after pricing disclosure.
+    "Cost 💲?"
+- Customer finds NiaHealth pricing too expensive and is passing on purchase for now, despite being on waitlist.
+    "Thanks its too expensive I will pass for now"
+- Original discount expired due to waitlist delay; in-home bloodwork fee adds significant cost beyond what customer wanted to spend, making total price unacceptable despite agent's offer to waive mobile fee.
+    "This would cost quite a bit more than I'd wanted to spend, so I think I will look for other options instead."
+- Customer reviewed pricing and decided to defer purchase decision by 1–2 months due to cost concerns.
+    "I looked at prices. This is something I will have to revisit in a month or two"
+- Customer expressed concern that NiaHealth platform is expensive; agent offered Lite plan at $299 but customer did not confirm purchase or proceed to checkout.
+    "I would love to use your platform but seems expensive."
+- Customer initiated conversation with 'Cost' query; agent provided pricing and promo details but customer did not respond or proceed to purchase.
+    "Cost"
+- Customer inquired about pricing but did not proceed to purchase; no explicit objection stated, but engagement ended after price overview.
+    "just wondering about pricing"
+- Customer finds the Ultra plan expensive, especially given travel requirement to Toronto for DEXA/VO2 Max testing from Kitchener. Asking about larger discounts in exchange for social media promotion.
+    "That would be great if you could find out as it's quite expensive"
+- Customer interested but cost is a concern; internal note suggests discount discussion needed before purchase.
+- Customer considers NiaHealth's pricing too high and is exploring competitor options.
+    "Looking at other options Price points are too high"
+- Customer inquired about membership cost as opening question; no indication of purchase completion or commitment after pricing was provided.
+    "What is the cost of membership?"
+- Customer expressed need to review pricing before committing; three plans range from $299–$1999, and no confirmation of purchase after pricing disclosure.
+    "Okay I'll try to check it out later. I need to see the cost."
+- Customer is price-sensitive; asking for rough cost before committing. Agent provided pricing ($379–$679) but customer has not confirmed purchase or proceeded to checkout.
+    "Basically trying to get my blood work comprehensively done, t levels, liver bio markers the works and am wondering a rough cost for that via you guys."
+- Customer asked about cost upfront; agent provided pricing but no confirmation of purchase or plan selection occurred in thread.
+    "What is the cost"
+- Customer explicitly stated affordability and cost are the primary obstacle preventing them from purchasing.
+    "Dont have any questions, just came down to cost issue, affordability."
+- Customer asked about pricing before committing; agent confirmed waitlist status but did not provide cost information in response to the specific question.
+    "May we know the cost for this"
+- Customer explicitly stated financial constraints as the reason for not purchasing at this time.
+    "I'm not interested at this time due to financial reasons"
+- Customer states the plan is too expensive and their benefits won't cover the test, making it financially unfeasible to purchase.
+    "its too expensive for me and my benefits won't cover the test"
+- Customer found the pricing higher than expected and is deferring purchase decision to a future date.
+    "Turned out to much more expensive than I planned. I will look into it again in a few months"
+- Customer asked about pricing; no indication of purchase decision after receiving plan options and promotion details.
+    "What does it cost?"
+- Customer declined purchase citing budget constraints; stated that even with $100 discount, the cost is not affordable this month.
+    "Even with $100 off not in the budget this month"
+- Customer is on long-term disability with limited finances and cannot afford the plan at this time; plans to return when financially able.
+    "I'm off work right now on long-term disability and my finances are limited."
+- Cost was higher than customer's budget; agent offered Lite Plan at $299 but customer did not commit to purchase.
+    "The cost was more than I was willing to pay"
+- Customer inquired about pricing; no indication of purchase after agent provided plan options and promotions.
+    "What's the cost"
+- Customer set a $1000 annual budget and requested a custom package. Agent offered $659 with promo, but customer has not confirmed acceptance or proceeded to checkout.
+    "I think if you could price out a package for me that would include the additional biomarkers that I would require, I will be interested in signing up. My budget is $1000 annually."
+- Customer needs to be in better financial position before affording the service; agent offered promotion but customer has not committed.
+    "This is definitely something interest to be in a better place financially before I can afford it"
+- Customer rejected the offering due to cost, specifically the $600 price point, and requested unsubscription.
+    "not for $600! pls unsubscribe me"
+- Customer wants to wait for the next promotion rather than use the current $100 discount code, indicating price sensitivity and preference for a better deal.
+    "I'll hold until the next promotion then. Part of the draw of joining Nia and including my wife was the offer."
+- Customer initiated conversation with 'Price' as their message, indicating cost is a primary concern before proceeding with purchase.
+    "Price"
+- Customer received promo offer for $200 off core membership but saw it change to $100 during signup. Seeking clarification on actual discount amount before purchasing.
+    "I received a promo offer for $200 off signing up for a core membership. I clicked on it and was about to sign up, but the promo offer changed to only being $100."
+- Customer states they cannot afford the pricing and declines the offer.
+    "Can't afford that."
+- Customer states cost exceeds their current budget despite agent offering promotional discount ($100 off Core or $200 off Ultra).
+    "the cost exceeds my current budget at this time"
+- Customer inquiring about add-on pricing ($390 gut microbiome test); no indication of proceeding with purchase after learning cost.
+    "What's the cost of the gut microbiome add on"
+- Customer asked about cost upfront before committing; agent provided pricing but no confirmation of purchase follows.
+    "Just let me know how much will cost..."
+- Additional $100 fee for mobile phlebotomist service in Nova Scotia; customer did not confirm acceptance of this cost or proceed with purchase.
+- Customer asking about pricing; agent provided plan costs ($299–$1999) but customer has not committed or proceeded with purchase.
+    "What is the cost for this testing?"
+- Customer believes NiaHealth is overpriced and the service doesn't match advertised value.
+    "To over priced, not as advertised, thanks anyways"
+- Customer initially inquired about pricing and expressed concern about cost visibility; no evidence of plan selection or purchase completion after agent provided pricing options.
+    "How much for the test? There is no me thinking of it anywhere"
+- Customer cannot afford the plan due to financial constraints; prioritizing essential expenses like food for their family.
+    "The cost of living doesn't allow for me to take care of my health and feed my family simultaneously"
+- Customer asked about pricing multiple times; no evidence of plan selection or purchase after pricing was provided.
+    "Hello Eric what is the cost $$$$?"
+- Customer asked about cost immediately after agent provided pricing ($299–$1999 range); no indication of proceeding with purchase.
+    "Cost?"
+- Customer explicitly asked about pricing; agent provided plan costs ($299–$1999 range) but customer has not confirmed purchase or plan selection.
+    "I just want to know the price"
+- Customer indicated lack of funds ('No money no funny'), suggesting cost is a barrier to purchase.
+    "No money no funny"
+- Customer asked about the offer; agent presented pricing tiers and discount options, but customer did not confirm purchase or request a discount code despite being offered one.
+    "Whats the offer?"
+- Customer has reduced personal finances and is researching costs rather than ready to purchase; explicitly stated will revisit later.
+    "I currently have a reduction in personal Finances so mainly subscribed to understand costs"
+- Customer inquired about pricing; no indication of plan selection or purchase completion after agent provided pricing information.
+    "Hello what are your charges?"
+- Customer expected pricing in the $300–$400 range but found the plan options ($299–$1,999) higher than anticipated. Even with current promotions, hesitant to commit.
+    "I thought it was going to be $300-$400 not $859 I'll have to pass for now"
+- Customer asked about a $100 off promotion; agent offered $75 discount instead. No confirmation of purchase after discount offer.
+    "I've singed up and I'm interested in the core membership. Can I still access the $100 off?"
+- Customer asked about cost upfront; agent provided pricing but no confirmation of purchase. Pricing range ($299–$1999) may be a barrier to conversion.
+    "What is the cost"
+- Customer asked about pricing; agent provided plan costs but no purchase confirmation or follow-up engagement occurred.
+    "How much does it cost"
+- Customer expected $300 off promotion from March 5; current promotion only offers $100-$200 off. Customer expressed disappointment ('too bad') when learning the larger discount had ended.
+    "I had registered when I received your Mar.5 promo for $300 off... Oh well, too bad"
+- Customer does not currently have funds to purchase and is waiting until they have financial capacity.
+    "I Will reach out when I have the funds"
+- Customer initially asked about monthly cost; upon learning plans are annual ($299–$1,999), explicitly requested removal from waitlist despite agent offering promotion ($100–$200 off).
+    "Curious of the monthly cost? Hey thanks but No thank you .. please remove me from your list"
+- Customer indicated pricing is outside their budget and unable to proceed with purchase.
+    "the pricing out of my budget"
+- Customer expressed frustration about unanswered cost questions and cost concerns, which delayed engagement. Agent offered 10% discount, but no confirmation of purchase decision in thread.
+    "I texted questions about costs? Yet you refuse to answer. Why? Making me second guess using your facilities."
+- Customer expressed concern about affordability upfront; agent provided pricing but no explicit confirmation of purchase or plan selection.
+    "How much does it cost, I dont have a lot of money"
+- Customer in Ponoka, Alberta faces $100 additional fee for mobile phlebotomist service; hesitation about extra cost not resolved before conversation ended.
+- Customer wants to pay for plan in installments; NiaHealth only offers full payment at checkout. Klarna payment option not yet available.
+    "I'm wondering if there's an option the pay for a plan in instalments?"
+- Customer expressed cost concerns after learning about plan pricing ($299–$1999 range); appears to be seeking ways to reduce expenses by using their own lab access.
+    "Can I have my coworker do my blood work, prep it at my lab and then send it? Even if I'm in NB to save me money?"
+- Customer stated the cost is out of budget and declined to participate even with an offered discount.
+    "It's out of my budget so I won't be participating even with the discount."
+- Customer asked about cost; agent deferred response to another conversation, leaving pricing question unresolved.
+    "What's the cost?"
+- Annual membership cost is outside customer's budget; declined despite offer.
+    "I didn't really realize the full cost, that it involves a year membership. I'm sorry but it's out of my budget!"
+- Customer indicated the pricing is outside their budget and expressed hesitation despite receiving waitlist access.
+    "It's a little out of my price Range but thanks for the info"
+- Customer interested in Core plan but finds the price steep; agent offered tiered discount codes but conversation was transferred to new SMS thread before confirmation of purchase.
+    "I would like to do the core but it's a little steep."
+- Customer on disability pension expressed concern about affording tests and needing to save for months or years before purchasing.
+    "I'm on a disability pension and will most likely have to save for months or years depending."
+
+## Other (92)
+Doesn't fit any other category.
+- Customer inquired about cash payment option, which NiaHealth does not offer. Unclear what payment methods are accepted.
+- Customer expressed gratitude and received a discount code (LastChance100Core0326) for $100 off Core plan, but no explicit confirmation of checkout or purchase completion in thread.
+- Customer was placed on waitlist and asked about Core plan biomarkers; conversation closed as it moved to SMS channel. No explicit purchase confirmation or hesitation observed.
+- Customer was placed on waitlist and promised access code within 1–3 days. No evidence of immediate checkout or purchase completion in this thread; stated intent to 'register shortly' but conversation ended before confirmation.
+    "I'll register shortly"
+- Customer is inquiring about employment/marketing roles at NiaHealth, not interested in purchasing a health plan.
+    "I was actually wondering if you may have any marketing roles open at the moment?"
+- Waitlist spot expiration and sign-up link provided, but no clear confirmation of purchase completion or customer response to agent's invitation.
+- Conversation contains insufficient information to determine purchase status or barriers.
+- Customer acknowledged waitlist removal and received access code but no explicit purchase confirmation or plan selection recorded in thread.
+- Customer asked clarifying questions about family plan billing and promo code status; agent provided answers and directed to SMS for continued support. No explicit purchase confirmation or abandonment in thread.
+- Insufficient conversation context to determine purchase intent or blocker.
+- Customer declined influencer partnership offer because husband wouldn't be included; wants to revisit in future when content strategy aligns better.
+    "I may have to pass for now as people would be confused why I'd be excluding him in this important testing."
+- Customer declined the offer without stating a specific reason; decision appears final for now.
+    "I am going to pass for now :)"
+- Customer received discount code and access code to sign up, but conversation closed before confirmation of purchase completion.
+- Customer engagement transferred to SMS channel; no explicit purchase confirmation or blocker evident in this thread.
+- Agent provided sign-up link, access code, and discount code, but no customer response or confirmation of purchase is visible in thread.
+- Conversation appears to be a system test/routing message with no substantive customer interaction or purchase intent visible.
+- Customer did not respond to appointment scheduling attempts; conversation redirected to SMS. Insufficient information to determine purchase status or blocking reason.
+- Customer asked about applying a 10% discount code at checkout; agent explained current promotion ($100-$200 off) was better. Conversation ended as customer moved to SMS channel; purchase completion status unknown.
+    "hi Eric how do I get this 10% off"
+- Customer was provided invite code and plan options but conversation was transferred to SMS; no confirmation of purchase in this thread.
+- Conversation contains only an agent greeting with no customer substantive engagement or purchase indicators.
+- Customer was placed on waitlist and provided plan details with active promotion. Conversation transferred to SMS before purchase confirmation visible in this thread.
+- Customer explicitly decided the service is not a fit for them and requested to stop receiving communications.
+    "I checked all info and decided that it's not for me."
+- Customer explicitly declined to proceed with NiaHealth after being offered access to purchase.
+    "I've decided against doing this."
+- Conversation closed; customer redirected to SMS thread. No purchase confirmation or blocking reason evident from available messages.
+- Conversation context insufficient; agent provided links and access code but no explicit confirmation of purchase or next steps from customer.
+- Customer is a content creator/influencer proposing a brand collaboration partnership, not a customer seeking to purchase a health plan.
+    "I'd love to explore a collaboration with you and create content that highlights your product in a way that aligns with my style."
+- Insufficient information to determine purchase status; customer sent only a gratitude message with no context about whether they completed checkout or are still evaluating.
+- Agent attempted to reach customer for scheduled appointment; no customer response provided in conversation.
+- Customer received access code and next steps but indicated they are currently busy (en route to work); no confirmation of plan selection or purchase completion in thread.
+    "I'm on my way to work right now but what's the next steps?"
+- Conversation lacks clear purchase context; appears to be a friendly closing exchange without explicit purchase confirmation or pre-purchase blocking questions.
+- Customer has signed up but not yet selected a plan; unclear if they will complete purchase or what blockers may exist.
+    "I signed up already. Just waiting on choosing what I order, is that okay?"
+- Customer expressed strong interest and accepted discount offer, but no explicit confirmation of purchase completion or checkout.
+    "That's great, I'd like to try the core plan I think."
+- Customer appears to be a spam/unsolicited business pitch (web design services) rather than a genuine prospect seeking NiaHealth services.
+    "I design modern and professional websites that help businesses build a strong online presence."
+- Customer removed from waitlist and provided access code, but unclear whether they proceeded through checkout or plan selection.
+- Customer was on waitlist, received activation code and discount offer, but conversation closed due to accidental message and redirect to SMS channel; purchase status unclear.
+- Conversation too minimal to determine purchase intent or barriers.
+- Agent initiated contact for a scheduled appointment, but no customer response or context provided to determine purchase status or obstacles.
+- Customer explicitly stated no longer interested in NiaHealth's services.
+    "No longer interested"
+- Customer received waitlist clearance and plan information but conversation closed before confirmation of purchase or plan selection.
+- Customer sent a thank-you message; conversation is too brief to determine purchase status.
+- Customer received sign-up links and access code but conversation closed before confirmation of purchase completion.
+- Customer asked about cost; agent placed them on waitlist and provided pricing links, but no confirmation of plan selection or purchase completion in thread.
+    "What would be the cost of the test?"
+- Customer explicitly stated they are not interested in NiaHealth's services.
+    "Not interested"
+- Customer was removed from waitlist and given access code, but no confirmation of plan selection or purchase completion in this thread.
+- Insufficient conversation data; customer provided only a single-word response with no context.
+- No substantive conversation content available; customer message format unclear or unsupported.
+- Conversation contains only minimal customer response with no context about purchase intent or blockers.
+- Customer was placed on waitlist; conversation transferred to SMS before purchase confirmation visible in this thread.
+- Customer message is empty or non-substantive; no conversation content to analyze.
+
+## Went silent (85)
+Customer stopped responding after agent reply; no explicit reason.
+- Customer did not respond after agent provided sign-up resources and access code. No explicit purchase confirmation or further engagement recorded.
+- Agent initiated contact for scheduled appointment but customer did not respond to clarify or confirm.
+- Customer requested a phone call but did not follow up after agent provided Calendly booking link and invite code expiration notice.
+    "I am interested. Could we make time for a phone call"
+- Customer did not respond to agent's follow-up outreach after a previous conversation was closed.
+- Customer sent only a test message and did not engage further with agent outreach.
+    "Test"
+- Customer asked questions in a previous conversation; agent responded in this thread but customer has not replied or proceeded to purchase despite invitation code expiring in 72 hours.
+- Agent provided sign-up link and discount code, but no response from customer indicates whether they attempted purchase or encountered issues.
+- Customer requested removal from waitlist due to change of mind; no explicit reason provided for declining the service.
+    "Please remove me from the waitlist - I've changed my mind"
+- Customer's husband was added to waitlist but customer (wife) has not yet confirmed she will proceed with purchase on her own behalf or relay information to husband.
+    "I haven't spoken to him yet but will let you know when he gives it to me."
+- Customer indicated interest but no confirmation of plan selection or purchase completion after receiving access code and onboarding instructions.
+    "Awesome, checking this out right away"
+- Agent provided sign-up links and access code, but no customer response recorded in thread to confirm purchase completion or next steps.
+- Customer provided minimal engagement ('Thanks') and conversation ended without purchase signals or follow-up questions.
+    "Thanks"
+- Customer did not respond after agent provided access code, sign-up link, and promotional offer.
+- Customer expressed interest in health goals but did not respond to agent's follow-up offer to answer questions and facilitate signup within the 72-hour invite window.
+- Customer received waitlist clearance and access code but has not yet completed signup; conversation ended without confirmation of plan selection or purchase.
+    "Will let u know asap"
+- Customer provided minimal initial response ('Ok'); conversation appears incomplete or terminated before substantive discussion of a purchase.
+    "Ok"
+- Customer did not respond to agent's appointment reminder message.
+- Customer did not respond to agent's re-engagement outreach after previous conversation was closed.
+- Customer has not responded to agent outreach after initial consultation about health plan selection prior to naturopath appointment.
+- Customer did not respond after agent provided location map and quoting tool links. Conversation ended without purchase confirmation.
+- Customer has not responded to agent follow-up after initial discussion about Core health plan.
+- Customer has not responded to agent's follow-up outreach after previous conversation closure.
+- Customer has not responded to agent follow-up after initial interest was expressed in previous conversation.
+- Customer has not responded to agent's follow-up check-in message about setting up a health plan.
+- Customer acknowledged agent's initial message but never completed sign-up or responded to follow-up instructions despite receiving biomarker comparison link and access code.
+    "Ok thank you"
+- Customer received sign-up link and access code but did not respond. Conversation was closed when SMS thread was initiated; unclear if customer completed purchase via app or SMS channel.
+- Customer did not respond to agent's follow-up check-in message after previous conversation was closed.
+- Customer received access code and promotional offer but did not respond to agent's follow-up. No evidence of purchase completion or further engagement.
+- Customer has not responded to agent outreach; conversation remains incomplete.
+- Customer did not respond after agent's initial outreach and greeting.
+- Customer did not respond to agent's scheduled appointment reminder.
+- Customer asked initial question but did not respond after agent provided detailed explanation and plan options with 72-hour invite code expiration.
+- Customer acknowledged agent's email follow-up but did not engage further or proceed with signup despite 72-hour code expiration window.
+- Customer did not respond to initial outreach message from agent.
+- Customer declined offer with 'No thank you' and did not engage further despite agent follow-up and offer to answer questions.
+    "No thank you"
+- Customer requested removal from waiting list; no engagement on purchase after agent response; unclear reason for withdrawal.
+    "Please take my name off the waiting list."
+- Customer corrected name in system but did not proceed with signup after agent provided invite code and access link.
+    "My name is not eduardo"
+- Customer requested to rejoin waitlist; agent provided access code to skip it, but no confirmation that customer proceeded with sign-up.
+    "could I get back on the waitlist?"
+- Customer engagement dropped mid-conversation; unclear if access code was successfully redeemed or if customer proceeded with signup after agent provided new code.
+    "Or maybe it did"
+- Customer did not respond to agent's waitlist expiration reminder and discovery call invitation.
+- Customer did not respond to agent's appointment confirmation message.
+- Customer requested to speak tomorrow but conversation was closed; no evidence they completed signup or purchased a plan.
+    "I was wondering if I could speak to you or someone tomorrow sometime."
+- Customer did not respond after agent provided plan comparison links, biomarker details, sign-up instructions, and access code.
+- Customer initiated contact but did not respond to agent's follow-up questions or provide context for their inquiry.
+- Customer has not responded after agent's follow-up message. No explicit purchase intent or completion confirmed.
+- Customer declined the offer and did not respond further to agent follow-up.
+    "No thanks you"
+- Customer stopped responding after agent's initial reply; no explicit objection stated but engagement ended without purchase.
+- Customer asked about setting up testing for two people but did not respond after agent provided signup instructions and plan guidance.
+    "How do I set up the test for Me and my wife?"
+- Customer unsubscribed from SMS marketing immediately after receiving promotional message; did not engage with offer or sign-up.
+- Customer engaged in scheduling phone calls but conversation ends after agent initiates call; no clarity on whether call occurred or purchase decision was made.
+- Customer asked about next steps and received sign-up instructions with access code, but no confirmation of purchase completion in the thread.
+    "What's my next step for signing up?"
+- Customer responded minimally ('Great!') to initial outreach but did not engage with offer or questions. Previous interaction shows no-show appointment pattern.
+    "Great!"
+- Customer indicated they would visit the website but did not complete purchase or follow-up in this conversation thread.
+    "I will check out your site first."
+- Customer asked about eligibility to join, agent provided access codes and invited questions, but customer did not respond further or proceed with signup.
+    "Am I still good to jump in? Or did I miss my chance"
+- Customer did not respond after agent provided plan comparison links and details about specimen handling/transport logistics.
+- Customer initiated contact but did not engage further after agent greeting.
+- Customer indicated wrong number contact and requested unsubscribe; no engagement with service offer.
+    "Sorry wrong number"
+- Customer declined interest and did not engage further despite agent follow-up and offer to answer questions.
+    "No thanks changed my mind for now. Not interested"
+- Customer indicated they will reach out if interested but did not engage further; invite code expiration window passed without purchase.
+    "I will be in touch if interested"
+- Customer asked initial questions but did not respond after agent provided promotional offer and booking link.
+    "Hello would you have time to awnser some questions this weekend or tommorow ?"
+- Customer asked about biomarkers in core package; agent provided detailed information and promotional offer, but no response from customer after agent's message.
+- Customer appeared to confuse the outreach with a job interview request. Conversation was redirected to SMS; no evidence of purchase intent or completion.
+    "Hi eric is it possible if I can do an interview on Monday?"
+- Customer did not respond to agent's appointment reminder message.
+- Customer did not respond after agent provided sign-up instructions and access code.
+- Customer did not respond to agent's appointment reminder and conversation was closed after customer engaged via SMS instead.
+- Customer stopped responding after agent provided plan details and service confirmation. No explicit purchase barrier identified, but no evidence of checkout completion.
+- Customer did not respond after receiving signup instructions and promotional offer from agent.
+- Customer was on waitlist and received detailed purchase instructions, but conversation was closed before confirming plan selection or checkout completion.
+- Customer did not respond after agent requested additional details to route their inquiry.
+- Customer received access code but did not confirm completion of sign-up or purchase in thread.
+- Agent sent pricing and signup details with access code, but no evidence customer completed purchase or responded to follow-up.
+- Customer sent 'STOP' commands during preview chat; engagement ended without progressing to purchase or expressing a specific concern.
+    "STOP"
+- Customer asked about Ontario clinic availability, received detailed information about Dynacare partners and mobile phlebotomy options, but did not respond further before conversation was closed and moved to SMS.
+    "Hi Eric Do you have any offices in ontario"
+- Customer expressed interest in comprehensive blood testing but did not respond after agent provided plan details and pricing information.
+- Agent provided signup links and invite code, but no evidence of customer response or purchase completion in the conversation thread.
+- Customer inquired about a Zoom call, agent provided calendar link and offered support, but customer did not respond or proceed with booking or purchase.
+    "Hey Eric i emailed earlier about a Zoom call but haven't heard anything about that?"
+- Customer did not respond to agent's outreach after being offered a discovery call booking link.
+- Customer expressed interest but did not follow up or complete purchase after agent's offer of support.
+    "I will check it out"
+- Customer acknowledged the offer but did not proceed with purchase. No explicit objection stated, but no follow-up engagement after agent's final message with promotional offer.
+    "I haven't had a great deal of time to read through everything. If I have questions, I'll let you know."
+- Customer has not yet selected or purchased a plan. They are on the waitlist pending plan selection within 5 days, but no purchase confirmation or plan choice has been recorded in this thread.
+- Customer received signup instructions and access code but did not confirm completion of purchase or next steps in thread.
+- Customer requested a call but missed the agent's attempt. Conversation was closed before purchase could be completed.
+    "Are you available now?"
+- Customer sent an email but did not respond to agent's follow-up or continue the conversation after being directed to SMS.
+- Customer did not respond after agent provided pricing, discount offer, and plan comparison resources. Conversation was closed as customer moved to a new SMS thread.
+- Customer referenced prior concerns communicated via text but did not articulate them in this thread. Insufficient context to determine purchase intent or specific blockers.
+    "I texted you already with my concerns."
+
+## Timing / Life event (74)
+Waiting on pregnancy, postpartum, travel, treatment, or other timing.
+- Customer indicated they need to think it over and expressed uncertainty about whether they can make it happen on their end; waitlist spot expiring suggests timing or readiness concerns.
+    "Let me think about it some more and we will see if I can make it happen on my end."
+- Customer is 3 months postpartum and expressed concern about whether it's the right time to join, citing this as a potential barrier to enrollment.
+    "I'm actually only 3 months postpartum. It might not be the best time for me to join."
+- Customer is interested but wants to defer purchasing until closer to summer; currently not the right time to commit.
+    "Still interested but will need to revisit this closer to the summer"
+- Customer has rescheduled advisory call multiple times and appears to be managing scheduling conflicts rather than progressing toward purchase.
+    "So sorry I've been so swamped! I had to move the call to tomorrow at 4!"
+- Customer indicated it is not a good time to purchase, suggesting a timing or life circumstance issue rather than a product or service concern.
+    "Not interested at this time"
+- Customer unable to commit at this time due to US-based scheduling conflict or life event.
+    "at that us time I am unable to commit to this"
+- Customer is waiting to confirm lab availability in Halifax for a specific travel window (May 19–21) before committing to purchase. Agent is still coordinating hotel draw logistics with Dynacare.
+    "Yeah I would be out in halifax on May 19 to the 21. So this would be good for me. We can reconnect at the end of the month."
+- Customer needs to discuss plan options and commitment with spouse before purchasing; awaiting that conversation.
+    "great, just got to talk to the wife about it before committing"
+- Customer wants to wait until husband returns home on Tuesday before signing up; timing dependent on spouse's arrival.
+    "My husband flies home Tuesday. Then we were going to sign up. Will that work?"
+- Customer has too much going on currently and is deferring purchase to a later time when circumstances are more convenient.
+    "I've got too much going on and I'll revisit your site another time."
+- Customer is traveling to visit family abroad until end of April and wants to postpone setup until after returning home.
+    "We cannot set anything up until the end of April because of travel plans to see our daughter abroad."
+- Customer is waiting until husband returns from travel on Tuesday before signing up together as a couple.
+    "My husband is flying home Tuesday then we will sign up. We want to do it together."
+- Customer is pregnant or planning pregnancy and needs clarification on when to start testing and whether membership can be paused during/after pregnancy.
+    "How long should you wait after pregnancy &/or finishing breastfeeding before starting? And are you able to postpone retest/put membership on hold if you get pregnant?"
+- Customer is deferring review to tomorrow; not ready to commit now despite valid invite code.
+    "I haven't had a chance to look at anything yet. I'll try tomorrow"
+- Customer missed scheduled appointment and has not rescheduled; unclear if still interested or blocked by timing constraints.
+- Customer missed scheduled discovery appointment and has not rescheduled; timing or availability constraints preventing engagement.
+- Customer is waiting to coordinate a visit to Edmonton where family is located before scheduling their blood work and DEXA scan appointment.
+    "I will look into this more and see if we can lineup an appointment when we are there next."
+- Customer is relocating to Bermuda for two years and cannot access lab services outside Canada, creating uncertainty about plan utility during their move.
+    "I'm currently a Canadian citizen living in Toronto, but will be moving to Bermuda for a couple years, will I still have access to the services in my plan while living outside of Canada?"
+- Customer is currently very sick and unable to focus on health testing setup. Recovery is the priority.
+    "And very sick at this time."
+- Customer's current blood panel shows no concerning results, so they are waiting until they feel a medical need to purchase preventive testing services.
+    "my blood panel is not showing anything of great concern in its current state so I will wait until I feel the need"
+- Customer waiting for doctor's appointment on April 6 before determining which tests are needed. Currently in Mexico and unable to proceed.
+    "I'm not going to know exactly what kinds of tests I require until after my doctors appointment on April 6. I'm in Mexico right now so I can't really move that forward."
+- Customer is traveling and unable to attend to blood testing setup for several days; has deferred until return.
+    "I'm travelling and won't be able to attend to it for a few days."
+- Customer is postpartum or planning pregnancy and needs clarity on optimal timing for testing; concerned about biomarker reliability during hormonal changes and breastfeeding.
+    "How long should I wait after having a baby? What happens if I get pregnant between retests?"
+- Customer needs to coordinate payment with their employer/corporate account before purchasing; waiting to resolve internal payment logistics.
+    "I'll connect in a bit once I figure out the best way to work payment w/ my corp."
+- Customer indicated it's not a good time to sign up; agent offered to reconnect when more convenient.
+- Customer stated this is not a good week to proceed and wants to revisit the decision next week.
+    "this is not a good week for me to look at this so I'm going to have to relook at this another week"
+- Customer explicitly states they need more time than the 72-hour invite window to decide; not ready to commit yet.
+    "we're still not ready to pull the trigger. I think we'll need more time than the 72 hours."
+- Customer plans to proceed with purchase in approximately one month; not ready to buy immediately.
+    "I plan on proceeding in about a months time."
+- Customer is currently busy and hasn't committed to testing; interested in exploring gut-autoimmune connection but timing unclear.
+    "Kind of busy to think about it, but tried to drill down and see why I got this ankylosing spondylitis issue"
+- Customer is delaying purchase decision for 30 days pending adjustment to new medications before starting health testing.
+    "I'm putting this off for a few months cause I'd new medications can you check back in 30 days"
+- Customer is still thinking about whether to purchase; timing doesn't feel right at present moment.
+    "Ya I'm still thinking about it"
+- Customer indicated it's not a good time right now and will reach out later this week to get started, suggesting a timing/availability constraint.
+    "I will reach out early later this week to get started"
+- Customer needs to reschedule their appointment; unable to proceed with purchase at the currently scheduled time.
+    "Sorry have to reschedule"
+- Customer is leaving for vacation on Tuesday and wants to defer blood work and testing until after returning. Concerned about timing and whether they must purchase today to avoid re-signup.
+    "I leave for vacation on Tuesday so this wouldn't be something I schedule until I get back anyways"
+- Customer deferred sign-up, saying they would look 'later tonight or tomorrow.' Waitlist spot expired same day; no follow-up indicating completion.
+    "Okay- I can look later tonight or tomorrow!"
+- Customer is on waitlist and concerned about losing the time-limited discount offer before gaining access to purchase.
+    "Will I lose that offer while waiting in the wsitlist?"
+- Customer is currently overwhelmed and not ready to make a decision; wants to revisit when they feel prepared.
+    "I'm feeling a bit overwhelmed right now. I will check back in with you guys when I am ready."
+- Customer waiting for spouse to decide whether to participate in the service before committing to personal purchase.
+    "Need a couple more days for my wife to decide if to participate or not as well"
+- Customer is leaving for vacation in approximately 2 weeks and requested to be contacted after returning, indicating they want to delay onboarding until after their trip.
+    "I asked to be contacted in 2 weeks since I am going on vacation!"
+- Customer recently completed blood work and is currently trying something; wants to wait before committing to a plan.
+    "I already have done blood work recently and am trying something ATM"
+- Customer asked to reschedule for next month, indicating they are not ready to start now despite having a waitlist spot available today.
+    "Please let's reschedule for next month"
+- Customer is in the process of establishing a women's health practice and plans to use NiaHealth services in the future, but not currently ready to purchase for personal use.
+    "I'm actually in the process of becoming a woman's health practitioner, so I'll keep you in mind when my clinic is up and running"
+- Customer is traveling and will not return to Canada until April 5, so cannot complete purchase or blood draw until then.
+    "I'm not back in Canada until April 5 so I can't take any action until then"
+- Customer indicates it's not a good time right now and wants to reconnect later; timing is not favorable for purchase.
+    "It's not a good time right now, let's reconnect later on"
+- Customer indicated it's not a good time to sign up now, but expressed openness to moving forward at a later date.
+    "If it's not a good time, let me know. We can reconnect when it's more convenient."
+- Customer completed similar testing recently and wants to wait 4 months to see changes before purchasing, so removed themselves from waitlist.
+    "I will do this 4 months later since I just had similar one recently, would like to see the changes by giving some time."
+- Customer decided timing isn't right for them at this moment and plans to sign up later, despite agent offering discounts and fee waivers.
+    "I was going to sign up but then saw that you don't prescribe medication. I have decided that the timing isn't right for me. I'll have to check it out later."
+- Customer has a busy work schedule over the next few weeks and wants to revisit in May when things settle down.
+    "The next few weeks are very busy for me at work Maybe we can revisit this in May Thanks"
+- Customer is on holiday and has deferred decision-making; agent notes he will follow up when he returns home.
+- Customer indicated it is not a good time right now, but expressed intent to purchase in the future.
+    "Sorry not a good time right now In future for sure"
+- Customer is traveling and wants to defer purchase decision until returning from holidays.
+    "I'm doing some research going on holidays and I will make a decision when I return most likely doing it."
+- Customer explicitly stated they are not interested at this time, suggesting timing or life circumstances are not favorable for purchasing now.
+    "I already let you know. I'm not interested at this time thank you"
+- Customer is currently focused on other specialist appointments and does not feel ready to start NiaHealth at this time; prefers to revisit later.
+    "I'm feeling too preoccupied with other specialists at this time right now. I would be interested to take another look at NiaHealth at a later time"
+- Customer is recovering from a left knee injury and currently in rehab, unable to perform the running-based VO2 Max test. Wants to postpone purchase until recovery is complete.
+    "I'm currently in rehab"
+- Customer is in the middle of moving and has postponed purchasing until after the relocation is complete.
+    "I'm not going to proceed my this time. In middle of moving."
+- Customer indicates it is not a good time to sign up; agent offers to reconnect later when more convenient.
+    "Ok thank you"
+- Customer requested to delay contact for 2 weeks due to vacation; currently on waitlist but not yet at plan selection stage.
+    "I am going on vacation, please wait 2 weeks to contact me"
+- Customer is currently on holiday and plans to consider purchasing in April, after the March promotional period ends.
+    "Maybe in April. On holidays now"
+- Customer indicates it's not a good time to proceed with signup; timing is not right currently.
+    "Sorry it's not gonna work"
+- Customer is currently in a caloric deficit and lower weight; wants to wait until they're not to start testing.
+    "Gonna wait until I'm not in a caloric deficit and lower weight, thanks."
+- Customer requested to reconnect in May; currently not ready to purchase and has deferred signup to a later time.
+    "can we reconnect later, in May please"
+- Customer explicitly stated they will wait; timing is not appropriate for them to purchase right now.
+    "Will wait"
+- Customer is currently dealing with a family issue and has deprioritized health testing; may revisit after resolving personal matters.
+    "Just dealing with a family issue will have a look soon"
+- Customer indicated they need more time before committing to a plan; not ready to purchase at this moment.
+    "Yeah I think I might need a bit more time!"
+- Customer indicated a call is scheduled for 6:30 PM but hasn't completed sign-up yet; appears to be waiting for that conversation before proceeding.
+    "Just booked a call for 630"
+- Customer indicated it's not a good time to sign up; prefers to reconnect later when more convenient.
+    "Not interested"
+- Customer cancelled for now and plans to reschedule once able to get tests done; timing constraint preventing immediate purchase.
+    "I have had to cancel for now. I will reschedule once I am able to get the tests done."
+- Customer indicated they will follow up in the next few days rather than completing signup immediately, suggesting they need time before purchasing.
+    "I'll be following up in the next few days thank you!"
+- Customer opted out of the waitlist despite being accepted, indicating they are not ready to commit to a testing plan at this time.
+    "Thanks I'm going to opt out for now anyways thank you"
+- Customer is postpartum and has decided to wait until 1 year postpartum before taking a NiaHealth blood draw, citing biomarker stability concerns.
+    "K, going to wait till 1 year postpartum then"
+- Customer is breastfeeding and unsure whether to proceed with testing now or wait until after breastfeeding ends.
+    "I am breastfeeding. Should I wait?"
+- Customer indicated absence next week and is waiting for a more convenient time to start; waitlist spot expired during absence period.
+    "I sent an email to Eric, indicating my absence next week. Shall I wait, what do you recommend?"
+- Customer is actively undergoing IVF treatment and has decided to wait until after the process, as IVF medications would affect testing accuracy.
+    "Ok. Let's wait. Thank you!"
+- Customer indicated this is not the right time to proceed with purchase and wants to reconnect at a later date.
+    "Yes lets reconnect at a later date. Not the right time for me"
+
+## Plan / Offering confusion (66)
+Doesn't understand which plan fits them, needs comparison or guidance.
+- Customer wants custom/mix-and-match packages or one-off tests; NiaHealth only offers annual plans with mandatory base tier. Customer already has many biomarkers from their doctor and is reluctant to pay for redundant testing.
+    "I am interested in doing the gut microbiome, micronutrients and Omega panel... but I already have a lot of the other measures from my Dr."
+- Customer uncertain about the difference between two similar plan tiers (Lite+ at $350 vs Lite at $299) and needs clarification before deciding.
+    "Are you able to tell me more about the difference between the Lite+ Plan for $350 and the Lite plan on your website for $299?"
+- Customer uncertain about plan selection between Core + CGM add-on vs. Ultra; needs clarity on whether existing Dexcom G7 data integrates with NiaHealth analysis before committing.
+    "I currently run dexcom g7. Would that be helpful?"
+- Customer unclear on how NiaHealth works, benefits, and pricing. Agent provided plan overview but customer has not indicated understanding or intent to proceed.
+    "I don't really understand how it works, what the benefits are and total cost?"
+- Customer unclear on whether spouse can be added to existing plan or requires separate profile; needs clarification on plan structure and family plan mechanics.
+    "Can i add her to my plan?"
+- Customer needs to review biomarkers and pricing details across plans before deciding; agent provided resources but no purchase completed in conversation.
+- Customer joined waitlist without seeing plan details upfront, then after reviewing the available plans, decided they were not interested in purchasing at this time.
+    "The only way to see your plans was to put my name in the list but now that I see what the plans are, I'm no longer interested at this time"
+- Customer asking about Core plan contents; unclear which plan fits their needs before committing to purchase.
+    "what's in core"
+- Customer was unaware that NiaHealth plans are yearly subscriptions and requested cancellation rather than purchase.
+    "I dont have a subscription. Please cancel if I do."
+- Customer is confused about account management and discount application workflow. Wants to delete existing account and re-signup with same email to apply $100 referral discount, but unclear on how to proceed with multiple discount options offered.
+    "the website is now asking me to enter the access code again so that I may choose my plan"
+- Customer comparing NiaHealth to functional health coaching and asking about plan differences, add-ons, and specific tests (DUTCH equivalent) before deciding.
+    "What would I be missing out on if I go with the basic package over the standard package? Am I able to add on the gut Microbiome test? Do you guys do a Dutch test or something equivalent?"
+- Customer needs to review plan options and biomarker details; agent provided links but no explicit confirmation of plan choice or purchase intent before conversation ended.
+- Customer asked basic questions about testing options and pricing for two people but did not receive clear comparison or family plan guidance, and showed no follow-up engagement after agent's reply.
+    "How do me and wife test and how much"
+- Customer requested detailed comparison between Lite and Core plans to determine which fits their needs; agent provided info but customer has not confirmed purchase.
+    "I am trying to figure out which plan is right for me, could you please expand on exactly what results I would receive from the lite plan and core plan."
+- Customer needs clear comparison of which plan suits her and her husband given their different priorities and medical histories; wants solid information to present to skeptical spouse before committing.
+    "I want to make sure I have solid clear information to present to him! My husband's a big sceptic and quite frugal so I want to make sure I have solid clear information to present to him!"
+- Customer asked about energy and metabolism testing, then gut/stomach testing. Agent provided detailed plan options and add-ons, but no evidence customer understood which plan fit their needs or proceeded to purchase.
+    "Do you do any testing for the gut/ stomach?"
+- Customer asked about $299 plan and what it covers; agent provided link to comparison page but no explicit confirmation that customer understood or proceeded with purchase.
+    "I thought there is an option for 299$. Is it available and what does it covers"
+- Customer was unaware the service is subscription-based and expressed concern about the subscription model, indicating misalignment with their preference for one-time testing.
+    "I didn't realize this is a subscription based service. I am only interested in testing and analysis."
+- Customer initially believed NiaHealth offered an at-home kit; clarification provided but no follow-up or purchase confirmation in thread.
+    "Hello - how much does your kit cost?"
+- Customer is interested in DEXA scans and biomarkers but hasn't committed to a plan. Has a consult scheduled for next week, suggesting they want guidance before purchasing.
+    "I would like to take a proactive approach to my health... Was interested in some dexa scans to track my journey. As well as biomarkers"
+- Customer feels pressured and expresses confusion about what they'd be signing up for; states they don't understand much about the offering yet.
+    "How do we sign up for something we didn't yet understand much about it. It's like I am feeling pressured while I have many questions."
+- Customer wants a mid-tier plan between Core and Ultra with 2–4 blood draws per year, but neither existing plan matches their needs without significant add-on costs or unwanted tests.
+    "I'm looking for a plan that's between your core and Ultra. I'd like to get tested 2x (if not 4x per year), but I don't require the Dexa and VO2 Max tests."
+- Customer asked about pricing but never confirmed which plan to purchase. Agent provided plan options and comparison link, but no evidence customer selected a plan or proceeded to checkout.
+    "What is the pricing for plans?"
+- Customer asked about coverage and process but did not select a plan after agent provided pricing and details. Conversation was closed before purchase confirmation.
+    "What's covered how does the process work?"
+- Customer unclear on pricing structure for add-on biomarkers/hormone panels; agent deferred to website link rather than providing clear pricing guidance.
+    "What currency? Also, what is the cost for add on markers like hormone panels etc?"
+- Customer unclear on the value proposition of annual plans versus potentially expecting monthly or one-time options, or unsure if the Ultra Plan ($1,999/yr) justifies the cost.
+    "Your annual plan for 2000 something what is the benefit of yearly plan as a customer?"
+- Customer expressed need for testing but received plan overview; no indication they understood which plan fits their needs or proceeded to purchase.
+    "Hello, i need some testinf done"
+- Customer unsure which plan includes their desired tests (general deficiencies + testosterone); agent provided links but customer never confirmed understanding or proceeded.
+    "i just wanted to do a blood panel test to see if i have any deficiencies somewhere and wanted to test my tes"
+- Customer asked only about cost and received pricing information but did not proceed to purchase or ask clarifying questions about plan selection.
+    "Cost?"
+- Customer asked how much testing costs and whether they can test everything, but did not proceed after receiving plan options and pricing.
+    "How much is it? Can I test everything?"
+- Customer asked for detailed biomarker list by plan tier but only received high-level summary. No evidence they understood which plan matches their needs or proceeded to checkout.
+    "Is there a list of markers for each tier?"
+- Customer is unclear on NiaHealth's plan options and pricing structure; asking about one-time testing availability and add-on costs before committing.
+    "Is there an option for a one time test? And how much is the omega 3 panel add-on"
+- Customer asked about pharmacogenomics testing but did not indicate which base plan they wanted or whether they understood how add-ons work with the pricing structure.
+    "Is this the testing for pharm genetics as well"
+- Customer wants Ultra plan features (DEXA, VO2Max) but only once yearly; the set Ultra plan includes twice-yearly blood draws, which doesn't match their preferred testing frequency.
+    "Is there a way to do the Ultra but only once a year? I would like the Dexa scan and VO2 max but not more than once a year"
+- Customer uncertain which plan fits their needs and wants to consult their family doctor before deciding. Concerned about additional costs for plan add-ons.
+    "I'm considering which plans to take, and I noticed there's an additional cost for adding something. I'd also like to discuss this with my family doctor to see which plan is best for me."
+- Customer wants to customize a blood panel for 3 family members but is uncertain whether the Core plan alone or Core + add-ons will meet their needs. Wants largest panel possible but unsure how to structure the purchase.
+    "Is there a way to customize the largest blood panel possible (over 150 markers) for 3 family members without the extra stuff in the ultra package?"
+- Customer exploring alternative plan structures (Ultra vs. Core + add-ons) to reduce blood draw frequency from twice yearly to once yearly; unclear if they've made a purchase decision.
+    "Is there a way to do the Ultra but only once a year?"
+- Customer unsure which plan tier fits their needs; exploring whether a middle option exists between Core and Ultra.
+    "Just curious if there is anything between core and ultra?"
+- Customer has diabetes and is uncertain about which plan covers their specific needs; needs clarity on plan selection despite being shown links.
+    "I have diabetes, only that, where is that 200 dollars, tomorrow is 31 March"
+- Customer unsure whether Core or Ultra plan meets their needs for twice-yearly blood draws; needs clarification on plan differences and add-on costs.
+    "I'd like to know which plan has a twice per year blood draw. Does the core plan do this or is it the other one?"
+- Customer reviewed pricing and plan details but determined the offering doesn't fit their needs; unclear which aspect (cost, scope, or plan structure) was the deciding factor.
+    "I've reviewed the plans and I don't think it's for me."
+- Customer asked about test types but did not proceed to purchase; unclear which plan fits their needs despite agent providing options and pricing.
+    "What type of tests are done?"
+- Customer uncertain about annual commitment; unsure which plan fits their need for one-off blood work without doctor involvement.
+    "really looking for some blood work without going through a doctor. Not sure I want to sign up annually"
+- Customer unclear about promotional offer; did not proceed with signup after agent explained the discount structure for Core and Ultra plans.
+    "200 off of what?"
+- Customer asked basic questions about how testing works and cost but did not engage further after receiving plan details and pricing information.
+    "How does testing work how much does it cost?"
+- Uncertain which plan level matches their needs; confused about plan options (thought 3 levels, now sees 2); unclear if NiaHealth's testing scope differs meaningfully from prior testing with another provider.
+    "I'm not sure what level or add-ons is right for me. Do you test different things, or will this mostly be a repeat of what I already had tested."
+- Customer interested in NiaHealth but unclear which plan includes desired services (microbiome analysis, 1:1 consultations). Requested discovery call to clarify fit before committing.
+    "I would be very interested in a phone call with someone from Niahealth to discuss exactly how I can benefit from your program"
+- Customer is on waitlist and has booked a discovery call to determine if NiaHealth is a good fit before committing to purchase. Has not yet completed signup or plan selection.
+    "Looking forward to talking to someone to ensure this is a solid fit for me."
+- Customer expressed interest but did not proceed with purchase after receiving plan overview and promotional details. No follow-up questions or commitment evident.
+- Customer asked about pricing without context; agent provided 3 options but customer did not proceed or ask clarifying questions.
+    "How much does it cost?"
+- Customer reviewed all plan options but decided none were the right fit after evaluation.
+    "after reviewing all plan options I'm no longer interested"
+- Customer asked a vague clarifying question about test offerings; agent provided links but no direct explanation of which tests are in each plan.
+    "What tests exactly?"
+- Customer received multiple plan and biomarker links but no clear indication they understood which plan suited their needs or committed to purchase.
+- Customer unclear on how NiaHealth testing works relative to Alberta Health, whether duplicate testing is allowed, and which plan fits their needs. Needs guidance on plan selection.
+    "Now if I got you to order more tests would Alberta Health say they won't do it because those tests were done already? I don't understand how this works."
+- Customer asked about pricing but did not receive sufficient plan comparison details to make a decision; no follow-up or purchase confirmation.
+    "How much is it?"
+- Customer expressed confusion about the service offering itself and did not proceed to purchase despite agent explanation and promotional offer.
+    "I'm just a little confused what the service is. Can you elaborate a bit more?"
+- Customer initially wanted a single blood test but was presented with multi-tiered plans. Unclear which plan matches their needs; agent provided comparison links but customer did not confirm understanding or proceed.
+    "I just a single blood test"
+- Customer asked about pricing but never selected a plan or proceeded with checkout after receiving plan comparison options.
+    "What is the price of the testing?"
+- Customer asked about pricing but received plan options without clear guidance on which plan matches their needs; no indication they selected or proceeded with purchase.
+    "How much is the test?"
+- Customer requested pricing but did not explicitly select a plan or proceed to checkout. Unclear if waitlist placement indicates intent to purchase or if customer is still evaluating options.
+    "Pricing pls"
+- Customer initially sought standalone DEXA scan pricing and same-day availability. Agent clarified DEXA is only available as an add-on to a paid plan, requiring plan selection and signup first.
+    "I'm looking to do a Dex scan in calgary. How much is it is there any openings today or tomorrow?"
+- Customer is unsure which plan to choose for hormone and weight loss testing; needs guidance on which offering best addresses their specific health concerns.
+    "I am not sure which route to go. So my concern is hormones and weight loss... I was hoping to get a complete blood panel done as I don't know what to do anymore."
+- Customer needs to compare biomarkers across plans to decide which offering fits their health goals.
+    "Where can I find which bio markers are done in each plan?"
+- Customer confused about plan pricing after agent provided costs; asking clarifying questions about plan options and costs suggests uncertainty about which tier fits their needs.
+    "What are the costs"
+- Customer asked about pricing but did not proceed after agent provided plan options and comparison link. No engagement or follow-up question.
+    "How much is the blood work"
+- Customer unsure which package to purchase; agent provided plan comparison links but no explicit purchase or selection confirmed before conversation closed.
+    "Just trying to determine which package I'd like to do that's all"
+
+## Scope of testing (57)
+Missing specific biomarkers, wants tests that aren't offered, scope unclear.
+- NiaHealth does not offer Galectin-3 testing, which the customer specifically needs measured.
+    "Can you please advise if you can measure Galectin 3?"
+- Customer interested in peptide therapy; NiaHealth does not offer this service, only testing and risk detection.
+    "Does your program include any peptide therapy."
+- Customer asked about peptide therapies; NiaHealth does not offer peptide testing or therapy services, which may not align with customer's health interests.
+    "Oh perfect! Does Nia offer peptide therapies?"
+- Customer seeking peptide and stem cell treatments and MTHFR gene testing; NiaHealth does not offer these services, only blood biomarkers and add-on pharmacogenomics.
+    "Like do you use peptides and stem cells. What are the practices?"
+- Customer seeking comprehensive vitamin, mineral, ESR, and autoimmune panels that NiaHealth doesn't fully offer; can access similar testing through their GP.
+    "I can access this through my GP so just trying to figure out how your offering is different…"
+- Customer is 31 and female; wants hormone testing but Core plan doesn't include comprehensive hormone panel, and add-on hormone panels are restricted to ages 45-55 for menopause screening.
+    "I'm 31 and female :/"
+- Customer uncertain about difference between 40 and 60 biomarker plans; needs clarity on which biomarkers are included in each tier before committing.
+    "What are the 40 bio markers and what are the 60 bio markers?"
+- Customer wants CTX and P1NP biomarkers tested; NiaHealth does not offer these specific markers.
+    "I'm wanting to test my CTX and P1NP but want to know what lab in Vancouver Canada I would visit to have this done."
+- Customer seeks specialized blood tests not available through their doctor, but doesn't believe NiaHealth offers tests beyond what their GP provides.
+    "It doesn't look like you have what I want. I want the blood tests that I can't get at the Dr's, not interested in paying for tests I can get for free at the Dr's."
+- Customer wants DEXA scans, which are not available on the east coast where they are located.
+    "What about your DEXA scans?"
+- Female Hormone Panel restricted to ages 45–55, excluding younger women with conditions like PCOS and other hormonal disorders. Customer views this as a clinical and equity gap that contradicts NiaHealth's accessibility positioning.
+    "I was a prospective patient ready to move forward with NiaHealth. This policy alone changed that."
+- Customer can obtain most tests covered by the Light plan for free through their doctor and has had other tests done that aren't included in the Light plan offering.
+    "Most of what is being tested on the light plan can be tested for free through my DR. In fact I've had some things tested that don't get covered under the lite plan."
+- Customer lacks understanding of what biomarkers are included in the Core plan and needs clarity on the specific testing scope before committing.
+    "What does the core get your? What biomarkers? Not that I know whay they are"
+- Customer interested in genetic testing for family planning and heavy metal testing; NiaHealth does not offer these specific services.
+    "Do you do any genetic testing to help inform family planning? Also wondering about heavy metal testing"
+- Customer wants to understand how NiaHealth's biomarkers compare to previous functional medicine testing they received in New York; unclear if the scope matches their needs.
+    "I've worked with a functional medicine practitioner in New York a couple years ago so I'm curious to know what other info this would tell me."
+- Customer seeking genetic testing for pancreatitis; NiaHealth does not currently offer this test, though multi-gene panel may be available in summer.
+    "Do you do genetic testing for pancreatitis"
+- Omega panel not available through preferred in-clinic partner (LifeLabs) in Vancouver; alternative at-home option carries $100 additional fee.
+    "the Omega panel is available in Vancouver, BC? It doesn't seem that I can select it."
+- Customer asked for a list of 150 biomarkers; unclear if NiaHealth offers this scope or if customer needs confirmation of specific biomarker availability.
+    "And can I list of the 150 biomarkers"
+- Customer is checking the specific biomarkers included in the $299 plan before committing to purchase.
+    "Is there a list of biomarkers in the 299 plan"
+- Customer has specific medical needs (spinal fusion monitoring, hyponatremia management, MMA testing for B12) that NiaHealth's standard panels don't support. Agent clarified NiaHealth focuses on preventive trending, not condition-specific monitoring.
+    "How does your team monitor inflammation or bone turnover markers to ensure long-term hardware success and monitor for Adjacent Segment Disease? Does your testing protocol include the necessary electrolyte and osmolality "
+- Customer wants to add specific tests not listed under standard plans; concerned about customization limitations since base panels cannot be modified.
+    "I was wondering if there is a possibility to add other tests not listed under the plan or add on tests?"
+- Customer is seeking specific biomarker panels (micronutrient, hormone, cardiometabolic, food sensitivities, heavy metals/chemicals, Galleri) and needs confirmation NiaHealth offers all requested tests.
+    "He's requesting I have the following and I'm wondering if NiaHealth is a good option to help: Micronutrient Hormone Cardiometabolic Food Sensitivities Heavy Metals and Chemicals Galleri"
+- Doctor requested food sensitivities, heavy metals, chemicals, and Galleri screening; NiaHealth doesn't offer these tests and cannot customize base panels.
+    "I'm working with a functional medicine Dr out of the US and would like some blood work. He's requesting I have the following..."
+- NiaHealth does not offer pTAU217 biomarker testing, which was the customer's primary need. Only APOE genetic test is available for Alzheimer's screening.
+    "I'm looking to obtain a biomarker test pTAU217 for Alzheimer's."
+- Customer seeking blood lactate testing which NiaHealth does not offer; VO2 Max only available as add-on to a plan, not standalone.
+    "I'm actually looking for a clinician who does Vo2 max AND blood lactate testing"
+- Customer asking about the specific type of microbiome test methodology used; unclear if the offering matches their needs.
+    "Are you aware of the type of microbiome test that is used?"
+- Customer inquiring about disease prevention scope, body scan add-ons, and whether lab analysis uses optimal ranges vs. standard Canadian normal ranges before committing.
+    "What's the scope of disease preventative or early screening in the testing? Do u do body scans as an add on? Are these labs analyzed in terms of optimal ranges or what's considered normal in Canadian health system."
+- Customer wants only a DEXA scan without purchasing a full plan. NiaHealth offers DEXA only as an add-on to base plans, not as a standalone service.
+    "I only want a dexa scan. Is that possible without a plan and no other tests"
+- Customer has ADHD and anxiety; concerned whether NiaHealth's biomarker testing can help with these conditions. Agent clarified NiaHealth doesn't diagnose or treat these but can measure related markers. Customer accepted explanation but did not proceed to purch
+    "I deal with anxiety and adhd can this help"
+- Customer unable to add Female Hormone Panel (age eligibility 45-55), Male Hormone Panel (reason unclear), and Inflammation Panel (only available in Ontario/Manitoba with in-clinic draws).
+    "I am not able to add Female hormone panel, Male hormone panel and Inflammation panel tests."
+- Reticulocyte count not available in any NiaHealth plan and cannot be added individually. Customer needs this specific biomarker.
+    "Is there one that's included reticulocyte count or can we add that marker at an extra cost if need be"
+- Customer concerned that ApoA1 biomarker listed on website for Core plan may not actually be included in first draw, creating distrust before purchase.
+    "Can you please confirm if ApoA1 is actually included or if this is false marketing? I am afraid if i go and pay, I might not get all of these things listed."
+- Customer wants blood work 3-4 times per year; standard plans offer 1-2 annual draws. Additional draws are expensive ($249-$399 each), making frequent testing unaffordable for the customer's needs.
+    "I want like 3-4 [blood work done every 2 months]"
+- Female hormone panel is restricted to ages 45–55 for menopause/perimenopause; customer is 33 and seeking hormone testing for acne management, which falls outside offered scope.
+    "I am a 33 year old woman, and I would really want a better understanding of my hormones as I've struggled with adult acne."
+- Unclear if NiaHealth tracks specific biomarkers customer wants; seeking confirmation on customization vs. standardized offerings.
+    "Can I track what I want or is it standardized binaries"
+- Customer needs a specific blood test; NiaHealth offers curated panels only, not individual tests. Mismatch between customer's need and service scope.
+    "I need to do a specific blood test"
+- Customer specifically wants genetic cancer marker testing, which NiaHealth does not offer. Only APOE and pharmacogenomics add-ons available.
+    "Do you do a package that checks genetic markers for cancers as well as a dexa scan and current health age with suggestive health and diet changes?"
+- Customer asked about artery blockage testing; agent clarified NiaHealth doesn't directly test for blockages, only cardiovascular risk biomarkers. Customer has not confirmed proceeding with plans.
+    "Do you have any plans that check for artery blockage? I recently had a blood test as a part of a physical and my LDL was slightly elevated."
+- NiaHealth does not offer glyphosate testing, which the customer was seeking for their relative.
+    "Does NiaHealth test for Glyphosate?"
+- Customer expected comprehensive hormone testing (testosterone, LH, DHT) in the base Core Plan, but Core only includes TSH and Fasting Insulin. Disappointed that hormone markers require paid add-ons; questions the value proposition.
+    "I assumed that the cheapest plan would include basic testosterone-related tests like what your MD would order and then the more expensive tests would include expansive hormone testing like LH and DHT. What's the point ot"
+- Customer needs several specific biomarkers (IGF-1, DHEA-S, Prolactin, Cortisol, Homocysteine, PSA, Total T3, Total T4, DHT, CMP as bundled panel) that NiaHealth does not offer or has limited availability for.
+    "im looking to get bloodwork done for a program/team that im working with and need rather specific stuff"
+- Customer wants DEXA scan as standalone purchase but it's only available as add-on to existing plans or with Ultra Plan. Unclear if they want to proceed with a plan.
+    "I'm interested in the scan only, is that okay?"
+- Customer seeks diagnostic and treatment support for peripheral neuropathy; NiaHealth does not diagnose or treat neurologic conditions, only offers general biomarker testing.
+    "I really want to avoid that path I want to avoid pharmaceuticals and I'd like to know what near Health knows about small fiber, neuropathy, peripheral neuropathy because if you can't help me in this way then I'm not inte"
+- Customer wanted ESR testing, which NiaHealth does not offer. While hs-CRP is available, ESR is not part of current testing panels.
+    "I am concerned about inflammation because my markers had been elevated for a long time"
+- Customer seeks full-body scan and condition-specific management for rheumatoid arthritis and diabetes; NiaHealth's biomarker testing and DEXA scans may not align with their clinical needs.
+    "I have rheumatoid arthritis and diabetes I want to make sure everything is okay want a full body scan"
+- Customer is seeking DEXA scan specifically; NiaHealth's current offering does not include bone density scanning, creating a scope mismatch.
+    "I'm just looking into a dexa scan nothing more."
+- Customer asked about specific biomarker availability (opioid risk, Alzheimer's) and received information, but no confirmation of purchase or plan selection in thread.
+    "What biomarkers can be tested for beside opiate risk and alzheimers?"
+- NiaHealth's biomarker panel does not include the specific biomarkers the customer needs for their health goals.
+    "just deceiving to have all these biomarkers and not have the ones that i need"
+- Customer's desired biomarkers (IGF-1, DHEA-S, Prolactin, Homocysteine, PSA) are not offered by NiaHealth; several hormone panels have age/gender restrictions that may not fit customer needs.
+    "Was curious if this is covered in any of the plans... The test I am missing are the below. IGF-1•DHEA-S•Estradiol•Testosterone, Total•Testosterone, Free•FSH•LH•SHBG•Prolactin•Free T3•Free T4•Total T3•Total T4•Homocystein"
+- Customer seeks TRT prescription services; NiaHealth only offers testing and reporting, not medication prescriptions.
+    "I'm currently with another clinic but do you guys prescribe trt as well?"
+- Customer requesting specific biomarkers (IGF-1, DHEA-S, Estradiol, Testosterone panel, FSH, LH, SHBG, Prolactin, thyroid panel, Homocysteine, PSA, Insulin, Vitamin D, B12, Iron/TIBC) and needs confirmation NiaHealth offers all of them before purchasing.
+    "looking for the below and wondering if you provide this. If you do what plans they are and the cost."
+- Customer wants a DEXA body scan as standalone service, but NiaHealth only offers it as an add-on to a main plan. Customer's primary interest cannot be purchased independently.
+    "All I want is the body scan to see how much fats on me"
+- Customer wants specific biomarkers (DHEA-S, Estradiol) that aren't offered or aren't available for their needs; unclear if remaining tests meet their requirements.
+    "I am looking to have other items covered that seem to be covered in other competing services."
+- Customer questioned the limits of health information tested and what NiaHealth cannot test for, suggesting uncertainty about whether the service covers their specific health concerns.
+    "What are the limits of the health information tested? What can't you test for?"
+- Customer uncertain whether ApoA1 biomarker is actually included in core plan; concerned about accuracy of FAQ and doesn't want to pay for services not delivered.
+    "can you please confirm if ApoA1 is actually included or if this is false marketing? I am afraid if i go and pay, I might not get all of these things listed."
+- Customer has [PHI] and is already being monitored by specialists for those conditions. Interested in mental health biomarkers (stress/anxiety/depression) but NiaHealth doesn't offer direct testing for these, only related markers.
+    "my specialists are already testing for the markers for what currently ails me (T1D, Liver) Not sure if NiaHealth does any checking for stress/anxiety/depression? That would be beneficial"
+- Customer initially sought standalone DEXA scan; learned it's only available as add-on to a plan, not as standalone service. Unclear if this resolved or remains a blocker.
+    "I was just looking for a dexa scan in my area...where is this located?"
+
+## Insurance / Benefits coverage (38)
+Wants to know if their insurance or HSA covers it before buying.
+- Customer's HSA insurance (Blue Cross) will not cover NiaHealth services because the company and their Nova Scotia nurse practitioner are not registered with Blue Cross.
+    "Blue Cross confirmed they will not cover your costs on my HSA. Reasons they stated was that Nia Health and the nurse practitioner for Nova Scotia are not registered with blue cross."
+- Customer wants to confirm insurance coverage before purchasing; unsure if their work insurance plan covers NiaHealth services.
+    "I do have a very good insurance place through work. I was wondering if you any services are covered by insurance?"
+- Customer waiting to confirm whether their insurance will cover NiaHealth services before committing to purchase.
+    "I am just waiting to see if my insurance will cover the cost before I proceed"
+- Customer needs to verify whether their Sunlife insurance plan covers NiaHealth services before committing to purchase.
+    "Does sunlife insurance coverage cover this?"
+- Customer asked about insurance coverage before purchasing. Agent provided HSA eligibility info and quote tool, but no confirmation that customer proceeded with purchase.
+    "What is the cost of these tests and is it covered by insurance"
+- Uncertain whether private insurance covers NiaHealth services; wants confirmation before purchasing.
+    "Are you covered by private insurance"
+- Customer wants to confirm insurance or HSA coverage before purchasing; agent provided resources but customer has not indicated they proceeded.
+    "Do I need my Dr. to provide me with a blood work requisition to get it covered"
+- Customer wants to confirm insurance or HSA coverage before committing to purchase; awaiting clarity on what their plan will cover.
+    "Is any of this covered by our health care, and what is the cost?"
+- Customer wants to confirm insurance coverage before purchasing; unsure if provincial health plan or personal insurer will cover NiaHealth services.
+    "Is this covered by medical or is there a cost associated and if so how much?"
+- Customer has limited HSA dollars remaining this year and is deferring purchase until they have more funds available, planning to return later.
+    "looked into my remaining HSA dollars for this year, I will defer for the time being and circle back at a later date"
+- Customer needs to confirm whether they can pay through their corporation as an executive benefit or must use HSA before committing to purchase.
+    "I have to see if I can pay for this through my corporation as an executive benefit, or if I should just put it through my hsa"
+- Customer needs to verify Manulife insurance coverage and whether plan qualifies before committing to purchase.
+- Customer needs to verify insurance coverage before purchasing. Wants confirmation that their private insurer will reimburse after they submit receipt from NiaHealth.
+    "I have private health insurance and if it says it is a gp who asked for the tests after I pay you and submit them the receipt they would reimburse me can you let me know"
+- Customer wants to confirm insurance coverage before purchasing; checking if OHIP or private insurance covers NiaHealth tests.
+    "I have OHIP, or all your tests are private"
+- Customer wants to know how much of the service cost their insurance benefits will cover before committing to purchase.
+    "So what is the cost involved and how much can be covered by my benefits?"
+- Customer wants to confirm insurance or HSA coverage before purchasing; agent provided guidance but customer has not confirmed coverage eligibility or proceeded to purchase.
+    "Is this ever covered by extended health insurance?"
+- Customer wants to confirm insurance or HSA coverage before purchasing; unsure if their specific plan will cover NiaHealth services.
+    "Are you working to be covered by any benefit plans in Canada"
+- Customer wants to verify if NiaHealth Core Program is covered under spouse's benefits plan before purchasing.
+    "I would like to see if Nia is covered by my husbands benefit plan. Is there something you could send me, that I could submit to see if it is eligible?"
+- Customer waiting for insurance company approval of a cost estimate before proceeding with purchase.
+    "I am waiting for my insurance company to approve the estimate I submitted"
+- Customer submitted benefits estimate and is waiting to hear back before proceeding with purchase.
+    "I just submitted the estimate for my benefits and waiting to hear back."
+- Customer wants to confirm insurance/HSA coverage details and obtain a formal quotation before committing to purchase.
+    "can you provide me with a quotation"
+- Customer needs to verify HSA eligibility before purchasing; awaiting quote to confirm plan qualifies for their health savings account.
+    "Is there anything that can be sent to me so I can make sure it qualifies for my HSA?"
+- Customer wants confirmation that NiaHealth is covered by OHIP or extended health insurance before purchasing. Agent clarified it's not OHIP-covered but HSA-eligible; customer did not proceed.
+    "Is it covered under OHIP or extended health coverages"
+- Customer needs to verify if their employer health spending account covers NiaHealth plans before committing to purchase.
+    "seeing if it's eligible to claim through my health spending account with my employer"
+- Customer wants confirmation that the $499 Core plan price (with at-home blood draw) is tax-inclusive and HSA-eligible before submitting for reimbursement.
+    "Is that 499 inclusive of tax? Also is that inclusive of the blood work so I'd be submitting $499 to HSA?"
+- Customer needs to verify whether NiaHealth services qualify as 'diagnostic services' under their specific employer health plan before committing to purchase for himself and wife.
+    "In the booklet it says that "diagnostic services" are covered. I don't know if you fall under that category? Do you have experience with that company and what plan they usually approve?"
+- Customer asking whether extended medical insurance covers NiaHealth services before purchasing; wants to verify coverage eligibility.
+    "Are you conversed by extended medical?"
+- Wants to verify if extended health benefits and HSA through employer will cover NiaHealth before committing to purchase.
+    "My reluctance is whether I can better take advantage of my companies extended health benefits as part of my process"
+- Customer wants to confirm if NiaHealth services are covered under their Wealthsimple enterprise plan before purchasing.
+    "I have a enterprise plan with wealthsimple. Can this be added to that?"
+- Customer wants to confirm insurance and MSP coverage before purchasing; agent provided general guidance but customer needs specific coverage verification from their insurer.
+    "I'm trying to figure out what I can do that is covered by my extended health and MSP."
+- Customer wants to verify insurance coverage through OEBAC before committing to purchase.
+    "Ya I have really good insurance as I work in the trades"
+- Customer asked about direct billing and insurance coverage before committing. Agent did not clarify direct billing options, leaving uncertainty about coverage and payment process.
+    "And do you get direct bill? Can I throw this thru insurance?"
+- Customer needs to discuss with partner and verify insurance/HSA coverage eligibility before committing to purchase; cited need to save up for the service.
+    "We just need to save up for this service! Do any of your services fall under work benefits typically?"
+- Customer asked about HSA eligibility in Alberta before purchasing; agent confirmed coverage may vary by insurer and recommended confirming with their provider first.
+    "Just curious about the HSA eligibility in AB"
+- Customer waiting to hear from insurance about coverage before committing to purchase, concerned about cost and making an uninformed decision.
+    "Im waiting to hear from my insurance. If the invite code expires before I make my decision, it's fine. I'll go somewhere else. I'm not taking an uninformed and rush decision for something so expensive."
+- Customer wants confirmation that their extended health insurance covers NiaHealth services before purchasing.
+    "Is this usually covered by extended health insurance?"
+- Customer is waiting to confirm Manulife insurance coverage before purchasing, and considering timing delay until summer due to current nursing status.
+    "I'm getting an estimate for my Manulife coverage & then I'll decide timing. I am currently nursing so I might wait until summer if the test is covered."
+- Customer asked if services are covered by insurance before purchasing. Agent provided HSA eligibility info and advised checking with their specific insurer, but no confirmation that customer proceeded with purchase.
+    "Are any of your services covered by insurance?"
+
+## Technical blocker (35)
+Broken access code, sign-up flow glitches, waitlist loop, app issues.
+- Customer did not receive waitlist removal notification and reports still being subscribed to waitlist despite agent sending access code and sign-up link.
+    "weirdly didnt get off waitlist messages and still subscribed..."
+- Customer's access code is not working, preventing sign-up completion. Agent provided a replacement code but no confirmation of successful redemption.
+    "Can you send another access code. The one above isn't working"
+- Customer created account but cannot locate referral code in email to apply $100 discount. Unsure how to proceed with checkout.
+    "I created an account but there is no code in the email below to add to my account to get the discount."
+- Customer is on a waitlist and has not yet been able to select or purchase a plan; waiting for waitlist clearance before plan selection becomes available.
+- Customer unable to sign up; access code reported as invalid. Agent provided replacement code but no confirmation of resolution.
+    "Code isn't valid. Haven't been able to sign up"
+- Wife stuck in endless waitlist during sign-up; unable to proceed past that gate despite attempting registration.
+    "I've tried signing up my wife for your service and she keeps getting added to a waitlist that never concludes."
+- Customer not receiving signup emails; communication channel blocked by spam filters, preventing access code delivery and sign-up completion.
+    "user said he wasn't getting message. think we're getting spam blocked."
+- Customer received access code and sign-up link but stopped responding after agent's final message; unclear if sign-up was completed.
+- Access code is routing customer to Core plan instead of Lite plan during checkout; unable to select desired Lite plan option.
+    "with the access code it is only allowing me to go on core"
+- Customer's access code expired and was not working in the system. Agent provided a replacement code, but no confirmation that customer successfully used it to complete signup.
+    "my invitation code is meant to work until end of day today - it is not being accepted by the system"
+- Customer unable to access invite code sign-up flow; entering email but experiencing access problems with the join link.
+    "I just want to book starting to lose interest hahaha"
+- Customer unable to add wife to existing account; system only shows his account. Needs separate email setup but unsure if access code will work for wife's account to bypass waitlist.
+    "Tried creating it but it shows my account only... I was hoping to get blood test done at the same time as my wife and the blood tester wont have to charge an additional 100 to come home."
+- Discount code initially provided by agent was incompatible with Ultra plan selection; customer attempting checkout but encountered promo code error.
+    "I tried to use the code that you gave me and I got this message: This code is valid, but doesn't apply to items in your order"
+- Customer is on a waitlist and has not yet been able to select or purchase a plan. They must wait 1-3 days before gaining access to plan selection.
+- Access code is forcing customer into Core plan instead of their intended Lite plan choice.
+    "I want to sign up on the lite plan but with this access code it is only letting me go with the core."
+- Customer is on a waitlist and has not yet completed signup or purchase; unclear if they can proceed to checkout.
+    "On the wait list!"
+- Customer experienced a sign-up flow glitch where the submit button was flashing and unresponsive, preventing them from proceeding with registration.
+    "The webpage seems to be in a loop and flashes. I can't hit the submit button to continue."
+- Invite code not working; sign-up page glitching with non-functional submit button.
+    "The invite code isn't working. The page keeps flashing/glitching and won't let me click the submit button."
+- Customer asked agent to add gut microbiome test but was directed to self-service checkout link; unclear if customer successfully completed the transaction through that link.
+    "Yes can you add it on please"
+- Sign-up page was flashing and preventing form submission. Agent indicated they fixed it, but no confirmation from customer that they successfully completed sign-up.
+    "It flashes and wont let me submit."
+- Customer encountered email typo during sign-up; unable to access account with incorrect email address on file.
+    "What email is it it's not letting me"
+- Customer encountered login error with invite code; agent resolved technical issue but no confirmation of successful plan selection afterward.
+    "It is saying the email used to get on the wait list is not valid"
+- Customer unable to proceed past 2-minute waiting queue when trying to join the waitlist; sign-up flow appears broken.
+    "Why can't you get past the 2 min waiting queue to put your name on a waiting list???"
+- Email verification emails were being blocked by customer's corporate domain (@recoveryalberta), preventing account activation and purchase completion.
+    "I signed up, created an account, and it is asking me to click to verify on an email sent to my account. The email hasn't come through, even in the junk folder."
+- Referral discount ($399 rate) not displaying in checkout flow; customer unsure if promotional pricing will apply at payment stage.
+    "when I login and choose core the only option is the $499 plan. How do I sign up for $399?"
+- Customer encountered access code error preventing website login; received new code but no confirmation of successful access or plan purchase after that point.
+    "When I click on my email address after the code I receive a message that I am not on the waiting list yet"
+- Customer encountered a sign-up flow error where the system repeatedly requests an access code and displays a wait-list message, preventing account creation despite agent providing a code.
+    "I tried to buy but it keeps asking for a code. When I request one it says I'm on the wait list."
+- Customer encountered waitlist during sign-up flow and needed agent intervention with access code to proceed. Unclear if they successfully completed checkout after receiving the code.
+    "I tried to sign up but it is putting me on a wait list so I can't sign up today to receive this offer?"
+- Customer unable to progress past initial sign-up steps despite having access codes; checkout flow appears broken or blocked.
+    "Even with access code I am never able to get any further to purchase"
+- Access code accepted but email not recognized on waitlist; customer unable to proceed with signup despite agent troubleshooting attempt.
+    "my access code works but it's claiming my email is not on the waitlist"
+- Customer unable to complete sign-up; stuck in a loop where the system repeatedly requests an access code during the registration process.
+    "I've tried signing in and choosing and it just keeps asking me for the code over and over again"
+- Customer placed on waitlist; must wait 1–3 days before gaining access to choose and purchase a plan.
+- Customer set up account but cannot locate where to apply referral code in checkout flow; unclear if discount applied automatically or requires manual entry.
+    "I have set up my account, but do not see where I can apply a code."
+- Sample dashboard returns 'report not found' error; customer unable to access dashboard to review before purchase.
+    "Sample dashboard doesn't work. I get error msg: report not found"
+- Customer received what appears to be a phishing or scam message about account verification and blue badge activation, unrelated to NiaHealth services. This suggests either conversation contamination or a technical/security issue with the support channel.
+    "Votre compte est admissible à l'activation du badge de vérification bleu."
+
+## Location / Availability (34)
+Not available in their province/city, no local clinic, lab coverage gap.
+- Customer lives in Quebec where NiaHealth doesn't operate. While they can visit Ontario occasionally, the inconvenience of traveling for appointments appears to be a barrier to signing up.
+    "I live in Quebec, I know your service isn't available in the province but I do visit Ottawa every so often."
+- Customer lives in Quebec where service is unavailable; exploring whether they can access service during visits to Ontario.
+    "I live in Quebec, I know your service isn't available in the province but I do visit Ottawa every so often."
+- Customer in Grand Falls-Windsor, Newfoundland uncertain about local blood draw availability; at-home option requires $100 additional fee.
+    "Just want to confirm there are providers that do the blood draws in my area of the province; grand falls Windsor"
+- Customer is in Alberta where NiaHealth has no in-clinic blood draw locations; only home-visit phlebotomists available with additional fee.
+    "Your information STILL doesn't tell me your location in Alberta"
+- Customer is a Quebec resident; NiaHealth does not currently operate in Quebec. While willing to travel to Ontario for testing, virtual consultations are not available to Quebec-based clients, making the service unsuitable.
+    "I noticed on your website that Quebec is not currently listed as one of the provinces where NiaHealth operates. I am a resident of Montreal."
+- Customer in Stephenville, NL concerned about local service availability; agent mentions mobile phlebotomist option but needs to confirm coverage for the area.
+    "Do you have a representative in Stephenville nl"
+- Customer in Halifax cannot select their location for VO2 max testing and DEXA scan in the signup flow; must select Toronto as workaround but uncertain if they completed checkout.
+    "the part I can't bypass is the part where it asks where we would like to have the vo2 max testing and dexa scan at? I know we can't get the dexa scan, it doesn't give Halifax as an option"
+- Customer in Hamilton, Ontario unsure if Dynacare clinics are conveniently accessible locally; at-home option available but requires additional $100 fee.
+    "Do you have any locations in Hamilton."
+- Customer in Ontario inquired about clinic locations; unclear if nearby Dynacare partners or at-home option ($100) meets their accessibility needs.
+    "Where are clinics in ontario"
+- Customer in Thunder Bay, ON initially uncertain about local lab partner availability; agent confirmed Dynacare partnership but conversation ends without purchase confirmation.
+    "I am in Thunder Bay, ON. Do lab draws occur at life labs here?"
+- Customer in Calgary, Alberta; no in-clinic option available in that province. At-home blood draw available but requires additional $100 fee.
+    "Do you have a Clinic in Calgary?"
+- Customer is likely outside MB/ON/BC and would face a home phlebotomy fee for blood draw; unclear if this service model meets their needs.
+    "Is this all via online services or is their in person as well?"
+- Customer is in Nova Scotia where most NiaHealth offerings aren't available yet. Uncertain if at-home blood draw service covers their specific location.
+    "It looks like most of your offerings aren't available here yet. Will they be in the future?"
+- Customer is in Calgary, Alberta where NiaHealth has no in-person clinics; mobile phlebotomist service available but at additional cost.
+    "Do you have a Calgary Alberta location?"
+- Customer is in Burlington, Ontario; Vo2max testing only available in Toronto or Ottawa, unclear if accessible from their location.
+    "Ok and they do the Vo2 max too"
+- Customer inquired about Alberta office availability; no in-clinic partner exists, only home blood draw option available at additional cost.
+    "Do you have office in Alberta?"
+- Customer prefers in-clinic blood draw in Edmonton but NiaHealth only offers at-home draws in Alberta currently.
+    "Does NiaHealth have locations in Edmonton to do the blood draw, rather than a fee for an in home blood draw?"
+- Customer asked where clinics are available; agent response indicates Ontario partnership only, suggesting potential geographic limitation concern.
+    "Where can I find a list of clinics?"
+- Customer in Alberta; no in-person clinic, only mobile draws with $100 fee. Also interested in potential future Alberta expansion.
+    "Where are you located in Alberta? When you do move into Alberta which city would you guys be looking at?"
+- Lives in Alberta where NiaHealth doesn't offer in-clinic blood draws yet; mobile phlebotomist fee ($100) plus plan cost ($299) may be prohibitive, and company doesn't test IGF-1 which customer specifically needs.
+    "I live in Alberta and I can't find anybody that wants to give me the proper hormone bloodwork... I'm trying to get IGF one and a few other ones and I can't get them."
+- Customer in Saskatchewan initially stated advanced tests unavailable without travel. While agent clarified mobile phlebotomists and some testing options exist, customer's opening concern about provincial service gaps remains unresolved.
+    "I live in Saskatchewan and you can't do any of thr advance tests here unless I travel so there is no point"
+- Customer lives in Quebec where NiaHealth does not currently operate. Would need to travel to Ontario for bloodwork, which is not feasible.
+    "I live in Quebec"
+- Customer concerned that clinic locations are too far away; unsure if mobile phlebotomy option resolves distance issue.
+    "I'm interested but concerned that the clinic locations are far away from me"
+- Customer is in Saskatchewan where NiaHealth does not offer in-clinic blood draws, requiring an additional $100 at-home draw fee which may be a barrier to purchase.
+- Customer in Saskatoon concerned about service availability; agent clarified that blood draws require additional $100 mobile phlebotomy fee through Dynacare.
+    "Can I use your services in Saskatoon?"
+- Customer is based in Montreal, Quebec. NiaHealth does not currently operate in Quebec and requires all testing in Ontario. Customer cannot use alternative bloodwork arrangements.
+    "I am based in Montreal... would I be able to travel to Ottawa for the initial specialized testing, and then complete the remainder of the plan at your Montreal location?"
+- Lives in Gatineau, QC; NiaHealth does not operate in Quebec. Customer would need to travel to Ontario for bloodwork, which is not feasible.
+    "I live in Gatienau, QC, across the river from Ottawa... Quebec is not an option."
+- Customer in Fort McMurray concerned about service availability; agent confirms at-home draw available but at additional $100 fee, which may have deterred purchase.
+    "I live in Fort mcmurray is that ok"
+- Customer in Edmonton wants to know about lab availability; NiaHealth only offers at-home blood draws in Alberta (for additional $100 fee), no physical lab location.
+    "Do you have a lab in Edmonton for the Cystatin C etc tests?"
+- Customer asked about blood exam options and where they can get tested, but agent asked for location before confirming lab partner availability. No confirmation that their area is covered.
+    "I just need to do a list of blood exams, how can I do that? I mean, can I go to a place and just do it?"
+- Customer in New Brunswick concerned about clinic availability; only at-home draws offered through mobile partner with additional $100 fee.
+    "I am located in New Brunswick, can I ask where your nearest clinic would be?"
+- Customer in Edmonton, Alberta seeking local lab for blood draw. NiaHealth only offers at-home draws through Dynacare for additional $100 fee; no physical lab location available in the province.
+    "is there any LAB to get blood drawn in Edmonton?"
+- Customer in Alberta; in-clinic blood draw options unavailable, only at-home draws offered for $100 additional fee.
+    "is blood drawn at my home or are there options to have it drawn at a clinic?"
+- Customer in Kelowna, BC has limited local access: nearest LifeLabs is in Vernon; some tests (VO2Max, DEXA) unavailable locally and require travel to Vancouver.
+    "Do you have a location in Kelowna, BC?"
+
+## Needs more information (32)
+General info-gathering; not enough context to categorize further.
+- Customer inquiring about clinician qualifications and team structure; no indication of purchase intent or readiness to proceed.
+    "What kind of clinicians are part of your team?"
+- Customer asked about test availability in Vancouver; agent provided options but conversation ended without purchase confirmation or next steps.
+    "Hi, where do I get the test? I live in Vancouver."
+- Customer is gathering background information about NiaHealth's clinical team qualifications and credentials; conversation has not progressed to plan selection or purchase intent.
+    "What is a licensed clinician? Schooling?"
+- Customer inquiring about tax eligibility (HSA and METC) before purchasing; agent provided information but no purchase confirmation or commitment shown.
+    "What about METC?"
+- Customer inquiring about whether blood tests are included; agent provided links but customer has not yet engaged with plan details or pricing.
+    "There will be a blood test provided?"
+- Customer inquired about DEXA scans but did not proceed with purchase; minimal engagement suggests information-gathering phase.
+    "Deca scan"
+- Customer asked about affordability and data privacy. Agent provided pricing and privacy details with links, but no confirmation of purchase or next steps in the thread.
+    "Yes I am curious on what the most affordable option is and where you store client data"
+- Customer inquired about service availability in Greater Toronto area; conversation ended after agent confirmed availability with no follow-up.
+    "Do you have locations in Greater Toronto"
+- Customer asking clarification question about clinician credentials and role; conversation ends after single agent response with no follow-up from customer.
+    "What do you mean my clinician? Physician? NP?"
+- Customer has initial questions but conversation stalled after agent directed them to calendar booking; no specific objection stated, just waiting for clarification on next steps.
+    "I have a couple of questions..."
+- Customer engaged positively with agent but did not express intent to purchase or ask about plans, pricing, or next steps. Conversation remained at relationship-building level without progressing to purchase consideration.
+    "I'll definitely reach out if I ever need any help or have questions!"
+- Customer inquiry is unclear; appears to be a request unrelated to plan purchase (possibly a technical support request or misrouted message).
+    "Download story_mention"
+- Customer explicitly declined to proceed at this time, citing no specific reason for their decision.
+    "I decided not to go ahead with Nia health right now."
+- Customer asked for detailed breakdown of the 60 biomarkers in the core program before committing; agent provided list but no indication customer proceeded to purchase.
+    "I am wondering what the 60 bio markers are in the core program."
+- Customer initially seeking physical store location in Edmonton; after clarification that NiaHealth offers at-home blood draws via Dynacare partner, no follow-up or purchase confirmation.
+    "Contact info for edmonton store please"
+- Customer is in initial information-gathering stage; has not yet received details about available tests or plan options.
+    "What test you gotta do"
+- Customer asked for quote assistance with Core plan + add-ons; agent provided links and access code but no explicit confirmation of purchase or next steps taken by customer.
+    "would the $200 off offer make it $299? Can you assist with building me a quote for core plan and some addons?"
+- Customer received links to plans and biomarkers but has not yet engaged with materials or indicated purchase intent.
+- Customer expressed interest but conversation ended without any plan selection, pricing discussion, or checkout steps initiated.
+    "I am super interested in having some tests run."
+- Customer requested more information about NiaHealth offerings; agent provided plan overview and promotional details, but customer has not yet engaged with materials or expressed readiness to purchase.
+    "Need more info"
+- Customer expressed interest in Ultra plan and gut health testing but indicated they want to review information and resources before deciding. No explicit purchase or confirmation in thread.
+    "Medium potential - want to read information and more resources"
+- Customer has borderline results from recent doctor bloodwork and wants to discuss add-ons and health concerns with someone before committing to a plan.
+    "I'd like to talk to someone first as I had some recent blood work from my doctor which he didn't call me about but I can see the results are borderline"
+- Customer asked a vague opening question about timing; conversation just beginning with no context on their intent or needs.
+    "How's your timing?"
+- Customer inquiring about dashboard integration with wearables and nutrition apps; agent provided detailed explanation but no confirmation of purchase intent or next steps taken.
+    "I'm interested in the plan but just wondering if it is more just a snapshot in time... or is a continuously updated dashboard"
+- Customer initially declined ('I think I will pass') and did not proceed with signup despite agent outreach. No explicit objection stated, but customer chose not to engage further with the offer.
+    "I think I will pass"
+- Customer declined to proceed after initial outreach; no specific reason given for declining.
+    "i am good. i am not going to proceed. but thank u for the opportunity"
+- Customer stated they want to do more research before committing, despite being placed on waitlist. Not yet ready to make a purchase decision.
+    "Going to do more research"
+- Customer is still deliberating and has not committed to purchase. Invite code expires in 72 hours but no decision made yet.
+    "Still trying to decide."
+- Customer was conducting exploratory research about NiaHealth's operational model and privacy practices in Nova Scotia. Expressed they were 'all good for now' and only casually checking the platform.
+    "I'm all good for now sorry to take your time. I was just checking out the platform and seem to have triggered this process."
+- Customer requested detailed pricing and biomarker information; no indication they reviewed materials or proceeded to purchase after agent's response.
+    "I'm curious if you have info you can send me on all of the optional biomarkers you test for and costs."
+- Customer was gathering information about post-test recommendations and supplement guidance before committing to purchase.
+    "With the results of your test, would you be recommending supplements for certain things i have deficiencies in? Or is that not what you guys do?"
+- Customer is still evaluating plan options and add-ons; planning to cross-reference with previous test results from Medcan before deciding.
+    "Nick will consider the options and follow up after checking with Medcan about his previous tests."
+
+## Eligibility / Fit (14)
+Age, medical condition, specialty need, or service-fit concerns.
+- Customer's daughter is pregnant; NiaHealth explicitly not designed for use during pregnancy due to hormonal and metabolic changes affecting biomarker interpretation.
+    "My daughter is currently pregnant and is 40 years old. She would like to know if your healthcare system provides care and ongoing monitoring for pregnant women."
+- Customer is pregnant; NiaHealth's biomarker testing is not designed for use during pregnancy due to hormonal and metabolic changes that affect data interpretation.
+    "Am I able to do it while pregnant?"
+- Customer has background in Lab Medicine and Health Research; believes NiaHealth's offering would not provide personal benefit given their expertise.
+    "I have a background in Lab Medicine and Health Research and I don't think I would benefit from the program personally."
+- Customer wants to order blood panel for 12-year-old child, but NiaHealth requires minimum age of 18 for testing.
+    "Was thinking of getting it done for my 12 yr old as well"
+- Customer is currently pregnant (6 weeks); NiaHealth's service is not designed for use during pregnancy due to hormonal and metabolic changes that affect biomarker interpretation.
+    "I am currently pregnant (6 weeks). I wanted to know if I can still apply to Nia Health tests?"
+- Customer has used similar testing services for years without health improvements and doesn't believe NiaHealth is the right fit for their needs.
+    "I have been doing testing for years and years with different Naturopaths and Nurse Practioners. Nothing has changed health wise. Just not for me."
+- Customer inquiring whether comprehensive blood analysis is appropriate for someone diagnosed with Lewy Body Dementia; clinical suitability unclear.
+    "Garry has been diagnosed with Lewy Body Dementia. We would like to proceed with the comprehensive blood analysis just in case it might reveal something of significance that we can work with. Is this within the parameters"
+- Customer is under 45 years old and ineligible for the Female Hormone Panel add-on they wanted until reaching that age threshold.
+- Customer is under 45 years old and ineligible for the Female Hormone Panel add-on they wanted; agent offered a workaround (purchase now, refund later) but no confirmation customer accepted.
+- Customer has deep veins and is concerned about ability to draw blood; unclear if NiaHealth's phlebotomists can accommodate this medical consideration.
+    "My vein are very deep"
+- Customer has anxiety disorder and ADHD; NiaHealth does not offer direct diagnosis or treatment for these conditions, only supportive biomarker screening. Unclear if customer's specific needs align with NiaHealth's preventive health scope.
+    "Can u guys help me with anxiety disorder and adhd"
+- Children ages 2 and 4 are ineligible; NiaHealth tests only available for individuals 18+.
+    "We are looking into testing our children's gut (2 years and 9 months old and 4 years and 8 months old)."
+- Customer is under 45 and ineligible for the Female Hormone Panel add-on; agent explains it's only available for ages 45–55 due to menopause/perimenopause focus.
+    "I'm not 45. Why can't I do it?"
+- Customer's daughters are 15 years old; NiaHealth has a minimum age requirement of 18, making them ineligible.
+    "My daughters may do it too. They are 15."
+
+## Comparing to competitor (8)
+Actively comparing NiaHealth to another provider (Viome, Function, GP, etc.).
+- Customer is actively comparing NiaHealth against another unnamed provider and expressing cost fatigue from previous health spending; uncertain if invitation resolved hesitation.
+    "I've tried so many things and spend so much money. Can you tell me more on why I should go with you over the next company"
+- Customer was actively comparing NiaHealth to Inside Tracker before deciding, and did not complete purchase after receiving comparison information and sign-up details.
+- Customer is actively comparing NiaHealth to Viome (a US-based competitor) and has not yet decided between providers.
+    "Trying to compare your service to Viome out of the US. What are the key differences?"
+- Customer is actively comparing NiaHealth to Viome and exploring switching from their current provider; no commitment yet despite agent's detailed response with pricing and plan options.
+    "I completed a full lab, saliva, stool and blood scan through Viome but the cross border expenses and supplement costs are making it unsustainable. I'd like to explore making a switch."
+- Customer is pursuing alternative testing approach (naturopath and food sensitivity test) before committing to NiaHealth.
+    "I'm gonna try a different route instead. I'm gonna see a naturopath and get a food sensitivity test done to rule out some potential food allergens."
+- Customer is actively comparing NiaHealth to SiPhox; agent provided differentiation but no indication customer proceeded to purchase.
+    "How is this different than siphox"
+- Customer is actively researching and comparing NiaHealth against other options before committing to a purchase.
+    "I will eventually book as I am looking into my best option."
+- Customer decided to go with another company (Felix Longevity testing) instead of NiaHealth.
+    "Sorry, decided to go with another company"
+
+Generated 2026-04-17 20:54 UTC
